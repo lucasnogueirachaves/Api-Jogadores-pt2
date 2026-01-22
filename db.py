@@ -1,0 +1,3 @@
+jogadores = {}
+times = {}
+contratacoes = {}
